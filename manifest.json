@@ -1,0 +1,20 @@
+{
+  "name": "Lucky Reels 好在線 — 免費 H5 老虎機娛樂演示",
+  "short_name": "Lucky Reels",
+  "description": "輕量級靜態老虎機娛樂演示，虛擬幣機制，無真實金錢交易。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "orientation": "any",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
