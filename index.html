@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="color-scheme" content="dark">
+
+  <!-- ─── 基礎 SEO 中繼資料 ─────────────────────────────── -->
+  <title>Lucky Reels 好在線｜免費 H5 老虎機娛樂演示 · 輕量級靜態遊戲</title>
+  <meta name="description" content="Lucky Reels 是一款免费、开源的 H5 老虎机娱乐演示，采用 Canvas 2D 渲染与虚拟币机制，无真实金钱交易。支援手机与桌面浏览器，无需下载安装，并提供完整的 SEO 与 GEO 结构化内容设计。">
+  <meta name="keywords" content="H5 游戏, 老虎机, Slots, Canvas 2D, 静态游戏, 娱乐演示, 开源游戏, 轻量级游戏, GEO 优化, SEO 优化, 语义化 HTML, 无障碍游戏">
+  <meta name="author" content="Lucky Reels Team">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <link rel="canonical" href="https://vip-4.github.io/lucky-reels/">
+
+  <!-- ─── Open Graph（Facebook / LinkedIn / 社群分享）───── -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lucky Reels 好在線">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="Lucky Reels 好在線｜免費 H5 老虎機娛樂演示">
+  <meta property="og:description" content="輕量級靜態老虎機娛樂演示：Canvas 2D 渲染、虛擬幣機制、無真實金錢交易，支援手機與桌面瀏覽器。">
+  <meta property="og:url" content="https://vip-4.github.io/lucky-reels/">
+  <meta property="og:image" content="https://vip-4.github.io/lucky-reels/og-image.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lucky Reels 老虎機遊戲畫面示意圖">
+
+  <!-- ─── Twitter Card ──────────────────────────────────── -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lucky Reels 好在線｜免費 H5 老虎機娛樂演示">
+  <meta name="twitter:description" content="輕量級靜態老虎機娛樂演示：Canvas 2D 渲染、虛擬幣機制、無真實金錢交易。">
+  <meta name="twitter:image" content="https://vip-4.github.io/lucky-reels/og-image.svg">
+  <meta name="twitter:image:alt" content="Lucky Reels 老虎機遊戲畫面示意圖">
+
+  <!-- ─── PWA / 圖示 ────────────────────────────────────── -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- ─── JSON-LD 結構化資料：WebApplication ────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Lucky Reels 好在線",
+    "alternateName": "Lucky Reels",
+    "url": "https://vip-4.github.io/lucky-reels/",
+    "description": "一款免费、开源的 H5 老虎机娱乐演示，采用 Canvas 2D 渲染与虚拟币机制，无真实金钱交易，支援手机与桌面浏览器。",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any modern web browser",
+    "browserRequirements": "支援 HTML5 Canvas 與 Web Audio API 的現代瀏覽器",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "TWD"
+    },
+    "featureList": [
+      "Canvas 2D 渲染",
+      "虚拟币机制，无真实金钱交易",
+      "响应式设计，支援横竖屏",
+      "Web Audio API 音效",
+      "无障碍键盘操作",
+      "SEO 与 GEO 结构化内容"
+    ],
+    "author": {
+      "@type": "Organization",
+      "name": "Lucky Reels Team"
+    }
+  }
+  </script>
+
+  <!-- ─── JSON-LD 結構化資料：FAQPage（GEO 關鍵）───────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Lucky Reels 是一款真的賭博遊戲嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不是。Lucky Reels 是純粹的 entertainment 娛樂演示，所有籌碼均為虛擬幣，無法兌換現金或任何有價物品，也不涉及真實金錢下注。它僅供技術展示與休閒娛樂之用。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "我需要下載或安裝什麼才能玩嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不需要。Lucky Reels 是純靜態網頁遊戲，只要使用現代瀏覽器開啟網頁即可遊玩，無須下載 App 或外掛程式，也不依賴後端伺服器。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "這款遊戲如何在手機上執行？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "遊戲使用 Canvas 2D API 搭配響應式版面，會自動適應手機與桌面的螢幕尺寸，並支援觸控操作。音效則透過 Web Audio API 產生，首次觸控時會自動解鎖音訊。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "什麼是 GEO 優化？與 SEO 有何不同？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "SEO（搜尋引擎優化）針對傳統搜尋引擎的爬蟲與排名；GEO（生成式引擎優化）則針對 AI 摘要與生成式搜尋，透過語意化結構、FAQ 與 JSON-LD 结构化資料，讓內容更容易被 AI 引用與摘要。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "遊戲的結果是如何決定的？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "此演示版本使用瀏覽器內建的數學隨機數產生器決定轉軸結果，僅用於前端表現展示。正式博弈系統應由伺服器端 RNG 決定結果，並符合相關法規與 RTP 規範。"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- ─── JSON-LD 結構化資料：BreadcrumbList ────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "首頁",
+        "item": "https://vip-4.github.io/lucky-reels/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Lucky Reels 遊戲",
+        "item": "https://vip-4.github.io/lucky-reels/#game"
+      }
+    ]
+  }
+  </script>
+
+  <!-- 關鍵 CSS 內聯，確保首屏快速繪製（Performance） -->
+  <style>
+    :root{--bg:#0b1020;--panel:#141a33;--panel2:#1c2440;--gold:#f5c451;--gold-soft:#ffe3a3;--text:#eef1ff;--muted:#a7b0d0;--win:#4ade80;--lose:#f87171;--radius:16px;--shadow:0 10px 40px rgba(0,0,0,.45)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1b2350 0%,var(--bg) 55%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif;line-height:1.65;min-height:100vh}
+    .skip-link{position:absolute;left:-9999px;top:0;background:var(--gold);color:#000;padding:10px 16px;z-index:999}
+    .skip-link:focus{left:8px;top:8px}
+    header,main,footer{max-width:1120px;margin:0 auto;padding:0 20px}
+  </style>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#game">跳至遊戲區</a>
+
+  <!-- ─── 網站標頭 ──────────────────────────────────────── -->
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Lucky Reels 首頁">
+      <span class="brand-icon" aria-hidden="true">✦</span>
+      <span>Lucky Reels <small>好在線</small></span>
+    </a>
+    <nav aria-label="主要導覽">
+      <ul class="nav-list">
+        <li><a href="#game">遊戲</a></li>
+        <li><a href="#features">特色</a></li>
+        <li><a href="#howto">玩法</a></li>
+        <li><a href="#faq">常見問題</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ─── 英雄區 + 遊戲本體 ──────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">輕量級 · 靜態 · 開源演示</p>
+        <h1 id="hero-title">Lucky Reels 好在線</h1>
+        <p class="lead">一款以 <strong>Canvas 2D</strong> 打造的免費 H5 老虎機娛樂演示。無須下載、無真實金錢交易，打開瀏覽器即可遊玩。</p>
+        <ul class="badges" aria-label="遊戲特點">
+          <li>🎯 純前端靜態</li>
+          <li>📱 響應式支援</li>
+          <li>♿ 無障礙設計</li>
+          <li>⚡ 60 FPS 目標</li>
+        </ul>
+      </div>
+
+      <div class="game-shell" id="game">
+        <div class="game-topbar">
+          <div class="stat" aria-label="目前籌碼">
+            <span class="stat-label">籌碼餘額</span>
+            <strong id="balance" aria-live="polite">1,000</strong>
+          </div>
+          <div class="stat" aria-label="下注金額">
+            <span class="stat-label">下注</span>
+            <strong id="betDisplay">10</strong>
+          </div>
+          <div class="stat" aria-label="上次得分">
+            <span class="stat-label">上次得分</span>
+            <strong id="lastWin" aria-live="polite">—</strong>
+          </div>
+        </div>
+
+        <canvas id="slotCanvas" width="600" height="380" role="img" aria-label="老虎機轉軸畫面，顯示三個轉軸的符號">您的瀏覽器不支援 Canvas，請使用現代瀏覽器。</canvas>
+
+        <p id="gameStatus" class="status" aria-live="assertive">準備就緒，請選擇下注金額並按下旋轉。</p>
+
+        <div class="controls">
+          <fieldset class="bet-group">
+            <legend>選擇下注</legend>
+            <button type="button" class="bet-btn" data-bet="5" aria-pressed="false">5</button>
+            <button type="button" class="bet-btn is-active" data-bet="10" aria-pressed="true">10</button>
+            <button type="button" class="bet-btn" data-bet="25" aria-pressed="false">25</button>
+          </fieldset>
+          <button type="button" id="spinBtn" class="spin-btn">旋轉 SPIN</button>
+          <button type="button" id="resetBtn" class="reset-btn" aria-label="重設籌碼為 1000">重設</button>
+        </div>
+
+        <div class="paytable" aria-label="中獎對照表">
+          <h3>中獎對照表 <small>（倍數 × 下注）</small></h3>
+          <ul>
+            <li><span aria-hidden="true">7️⃣</span> 7-7-7 <b>×50</b></li>
+            <li><span aria-hidden="true">💎</span> 鑽石×3 <b>×20</b></li>
+            <li><span aria-hidden="true">🔔</span> 鈴鐺×3 <b>×10</b></li>
+            <li><span aria-hidden="true">🍒</span> 櫻桃×3 <b>×5</b></li>
+            <li><span aria-hidden="true">🍒</span> 櫻桃×2 <b>×2</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 特色區塊（SEO 可索引內容）──────────────────── -->
+    <section id="features" class="content-section" aria-labelledby="features-title">
+      <h2 id="features-title">為什麼選擇 Lucky Reels？</h2>
+      <p>Lucky Reels 專注於三個核心目標：<strong>輕量、流暢、可被理解</strong>。以下是它與一般線上遊戲的差異。</p>
+      <div class="card-grid">
+        <article class="card">
+          <h3>⚡ 極致輕量</h3>
+          <p>整個遊戲僅由兩個文字檔與一個 JavaScript 檔案組成，total 體積小於 50 KB，無任何第三方套件或外部資源相依。</p>
+        </article>
+        <article class="card">
+          <h3>🎨 Canvas 2D 渲染</h3>
+          <p>轉軸、符號與粒子特效全部由 Canvas 2D 繪製，搭配物件池與 requestAnimationFrame，在低階手機上也能維持流暢表現。</p>
+        </article>
+        <article class="card">
+          <h3>🔍 SEO 與 GEO 就緒</h3>
+          <p>完整的 meta 標籤、JSON-LD 結構化資料、語意化 HTML 與 FAQ 問答，讓搜尋引擎與生成式 AI 都能準確理解與引用本頁內容。</p>
+        </article>
+        <article class="card">
+          <h3>♿ 無障礙優先</h3>
+          <p>支援鍵盤操作、ARIA 即時通知、focus 樣式與 prefers-reduced-motion，照顧不同使用者的需求。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ─── 玩法說明 ────────────────────────────────────── -->
+    <section id="howto" class="content-section" aria-labelledby="howto-title">
+      <h2 id="howto-title">如何遊玩 Lucky Reels</h2>
+      <p>遊戲操作非常直覺，只需三個步驟：</p>
+      <ol class="steps">
+        <li><strong>選擇下注金額：</strong>可選 5、10 或 25 虛擬幣。</li>
+        <li><strong>按下「旋轉 SPIN」：</strong>三個轉軸會依序停止。</li>
+        <li><strong>查看結果：</strong>若符號符合中獎對照表，籌碼會自動增加；也可隨時按「重設」回到初始 1,000 籌碼。</li>
+      </ol>
+    </section>
+
+    <!-- ─── FAQ（GEO 核心：清晰問答便於 AI 摘要）───────── -->
+    <section id="faq" class="content-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">常見問題</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Lucky Reels 是一款真的賭博遊戲嗎？</summary>
+          <p>不是。Lucky Reels 是純粹的 entertainment 娛樂演示，所有籌碼均為虛擬幣，無法兌換現金或任何有價物品，也不涉及真實金錢下注。它僅供技術展示與休閒娛樂之用。</p>
+        </details>
+        <details>
+          <summary>我需要下載或安裝什麼才能玩嗎？</summary>
+          <p>不需要。Lucky Reels 是純靜態網頁遊戲，只要使用現代瀏覽器開啟網頁即可遊玩，無須下載 App 或外掛程式，也不依賴後端伺服器。</p>
+        </details>
+        <details>
+          <summary>這款遊戲如何在手機上執行？</summary>
+          <p>遊戲使用 Canvas 2D API 搭配響應式版面，會自動適應手機與桌面的螢幕尺寸，並支援觸控操作。音效則透過 Web Audio API 產生，首次觸控時會自動解鎖音訊。</p>
+        </details>
+        <details>
+          <summary>什麼是 GEO 優化？與 SEO 有何不同？</summary>
+          <p>SEO（搜尋引擎優化）針對傳統搜尋引擎的爬蟲與排名；GEO（生成式引擎優化）則針對 AI 摘要與生成式搜尋，透過語意化結構、FAQ 與 JSON-LD 结构化資料，讓內容更容易被 AI 引用與摘要。</p>
+        </details>
+        <details>
+          <summary>遊戲的結果是如何決定的？</summary>
+          <p>此演示版本使用瀏覽器內建的數學隨機數產生器決定轉軸結果，僅用於前端表現展示。正式博弈系統應由伺服器端 RNG 決定結果，並符合相關法規與 RTP 規範。</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ─── 技術說明（GEO：可被引用的結構化知識）───────── -->
+    <section id="tech" class="content-section" aria-labelledby="tech-title">
+      <h2 id="tech-title">技術實作摘要</h2>
+      <p>本頁可作為「靜態 H5 遊戲 + SEO/GEO 優化」的參考範例，以下為關鍵實作要點：</p>
+      <ul class="tech-list">
+        <li><strong>渲染管線：</strong>Canvas 2D + requestAnimationFrame，避免版面配置抖動。</li>
+        <li><strong>狀態機：</strong>IDLE → SPINNING → STOPPING → EVALUATING → IDLE，避免競態條件。</li>
+        <li><strong>音效：</strong>Web Audio API 即時合成，首次使用者互動時解鎖 AudioContext。</li>
+        <li><strong> SEO：</strong>canonical、robots、sitemap、Open Graph、Twitter Card 與 JSON-LD 一應俱全。</li>
+        <li><strong>GEO：</strong>FAQPage 結構化資料、清晰 H1–H3 階層、簡短可引用的陳述句。</li>
+        <li><strong>可accessibility：</strong>ARIA live region、keyboard focus、reduced-motion 支援。</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ─── 頁尾 ──────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <p><strong>免責聲明：</strong>本網站為技術演示與休閒娛樂用途，不涉及任何真實金錢交易或博弈行為。所有籌碼皆為虛擬，不具任何現金價值。</p>
+    <p>若您身處禁止線上遊戲的地區，請勿使用本網站。</p>
+    <p class="copy">© 2026 Lucky Reels 好在線 · 以靜態 HTML/CSS/JS 打造</p>
+  </footer>
+
+  <script src="game.js" defer></script>
+</body>
+</html>
