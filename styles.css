@@ -1,0 +1,230 @@
+/* ============================================================
+   Lucky Reels 樣式表
+   設計目標：輕量、響應式、無障礙、高效能
+   ============================================================ */
+
+/* ─── 基礎重置 ─────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:radial-gradient(1200px 620px at 50% -12%,#1b2350 0%,#0b1020 58%);
+  color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI","Noto Sans TC","PingFang TC",sans-serif;
+  line-height:1.65;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+img,svg,canvas{max-width:100%}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* ─── 網站標頭 ─────────────────────────────────────────── */
+.site-header{
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:14px;
+  padding-top:22px;padding-bottom:18px;
+  border-bottom:1px solid rgba(245,196,81,.16);
+}
+.brand{
+  display:inline-flex;align-items:center;gap:10px;
+  color:var(--text);text-decoration:none;
+  font-size:1.25rem;font-weight:800;letter-spacing:.3px;
+}
+.brand small{color:var(--gold);font-weight:600;font-size:.82rem}
+.brand-icon{
+  display:grid;place-items:center;
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--gold),#d99b2b);
+  color:#1a1206;font-size:1.1rem;
+}
+.nav-list{
+  display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-list a{
+  display:block;padding:8px 14px;border-radius:999px;
+  color:var(--muted);text-decoration:none;font-size:.92rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:rgba(245,196,81,.12);color:var(--gold)}
+
+/* ─── 英雄區 ───────────────────────────────────────────── */
+.hero{
+  display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+  gap:clamp(24px,4vw,56px);align-items:center;
+  padding:clamp(32px,6vw,72px) 0;
+}
+.hero-copy .eyebrow{
+  color:var(--gold);font-weight:700;font-size:.8rem;
+  letter-spacing:2px;text-transform:uppercase;margin:0 0 10px;
+}
+.hero-copy h1{
+  font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.12;
+  margin:0 0 16px;
+  background:linear-gradient(100deg,#fff 20%,var(--gold-soft) 80%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{color:#cdd4f0;font-size:clamp(1rem,1.5vw,1.12rem);margin:0 0 20px}
+.lead strong{color:var(--gold-soft)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.badges li{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+  padding:6px 12px;border-radius:999px;font-size:.82rem;color:var(--muted);
+}
+
+/* ─── 遊戲外殼 ─────────────────────────────────────────── */
+.game-shell{
+  background:linear-gradient(160deg,var(--panel),#0e1429);
+  border:1px solid rgba(245,196,81,.22);
+  border-radius:calc(var(--radius) + 6px);
+  padding:clamp(16px,2.5vw,26px);
+  box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+}
+.game-shell::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(500px 200px at 50% 0%,rgba(245,196,81,.08),transparent 70%);
+}
+.game-topbar{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px;
+}
+.stat{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);
+  border-radius:var(--radius);padding:10px 12px;text-align:center;
+}
+.stat-label{display:block;color:var(--muted);font-size:.72rem;letter-spacing:1px}
+.stat strong{display:block;font-size:1.25rem;color:var(--gold-soft);font-variant-numeric:tabular-nums}
+#slotCanvas{
+  display:block;width:100%;height:auto;
+  background:linear-gradient(180deg,#0a0f22,#111734);
+  border-radius:var(--radius);
+  border:1px solid rgba(245,196,81,.25);
+  box-shadow:inset 0 0 40px rgba(0,0,0,.5);
+}
+.status{
+  min-height:1.6em;margin:12px 0;text-align:center;
+  color:var(--muted);font-size:.92rem;
+}
+.status.is-win{color:var(--win);font-weight:700}
+.status.is-lose{color:var(--lose)}
+
+/* ─── 控制項 ───────────────────────────────────────────── */
+.controls{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:12px;margin-top:14px;
+}
+.bet-group{
+  display:flex;align-items:center;gap:6px;
+  border:1px solid rgba(255,255,255,.12);border-radius:999px;
+  padding:4px 10px;margin:0;
+}
+.bet-group legend{float:left;margin-right:8px;color:var(--muted);font-size:.78rem;padding:0 4px}
+.bet-btn{
+  min-width:42px;padding:8px 12px;border:1px solid transparent;
+  border-radius:999px;background:rgba(255,255,255,.06);color:var(--text);
+  font-weight:700;transition:transform .15s,background .2s,color .2s;
+}
+.bet-btn:hover{background:rgba(245,196,81,.18)}
+.bet-btn.is-active{background:var(--gold);color:#1a1206}
+.bet-btn:active,.spin-btn:active{transform:scale(.96)}
+.spin-btn{
+  padding:12px 34px;border:0;border-radius:999px;
+  background:linear-gradient(135deg,var(--gold),#e09b24);
+  color:#1a1206;font-weight:900;letter-spacing:1px;font-size:1rem;
+  box-shadow:0 6px 20px rgba(245,196,81,.3);
+  transition:transform .15s,box-shadow .2s,filter .2s;
+}
+.spin-btn:hover{filter:brightness(1.08);box-shadow:0 8px 26px rgba(245,196,81,.42)}
+.spin-btn:disabled{filter:grayscale(.7);cursor:not-allowed;box-shadow:none;opacity:.7}
+.reset-btn{
+  padding:10px 16px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.18);
+  background:transparent;color:var(--muted);font-size:.85rem;
+}
+.reset-btn:hover{color:var(--text);border-color:var(--gold)}
+
+/* ─── 中獎對照表 ───────────────────────────────────────── */
+.paytable{
+  margin-top:18px;padding-top:14px;
+  border-top:1px dashed rgba(255,255,255,.12);
+}
+.paytable h3{margin:0 0 10px;font-size:.95rem;color:var(--gold-soft)}
+.paytable h3 small{color:var(--muted);font-weight:400;font-size:.78rem}
+.paytable ul{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:0}
+.paytable li{font-size:.85rem;color:var(--muted)}
+.paytable li b{color:var(--gold)}
+
+/* ─── 內容區塊 ─────────────────────────────────────────── */
+.content-section{padding:clamp(28px,5vw,56px) 0;border-top:1px solid rgba(255,255,255,.07)}
+.content-section h2{
+  font-size:clamp(1.5rem,3vw,2rem);margin:0 0 14px;
+  color:#fff;
+}
+.content-section p{color:#c4cbe6;max-width:78ch}
+.content-section strong{color:var(--gold-soft)}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}
+.card{
+  background:linear-gradient(160deg,var(--panel),var(--panel2));
+  border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);
+  padding:20px;transition:transform .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(245,196,81,.35)}
+.card h3{margin:0 0 8px;font-size:1.05rem;color:var(--gold-soft)}
+.card p{margin:0;font-size:.9rem}
+
+.steps{color:#c4cbe6;max-width:78ch;padding-left:1.3rem}
+.steps li{margin-bottom:10px}
+
+.faq-list{max-width:78ch}
+.faq-list details{
+  background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);
+  border-radius:12px;margin-bottom:10px;overflow:hidden;
+}
+.faq-list summary{
+  padding:14px 18px;cursor:pointer;font-weight:600;color:#fff;
+  list-style:none;position:relative;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";position:absolute;right:18px;color:var(--gold);font-weight:700;
+}
+.faq-list details[open] summary::after{content:"−"}
+.faq-list details p{margin:0;padding:0 18px 16px;font-size:.92rem}
+
+.tech-list{max-width:78ch;color:#c4cbe6;padding-left:1.3rem}
+.tech-list li{margin-bottom:8px}
+
+/* ─── 頁尾 ─────────────────────────────────────────────── */
+.site-footer{
+  padding:28px 20px 40px;border-top:1px solid rgba(255,255,255,.08);
+  color:#8f98b8;font-size:.82rem;
+}
+.site-footer p{margin:6px 0;max-width:86ch}
+.site-footer strong{color:var(--gold-soft)}
+.site-footer .copy{margin-top:16px;opacity:.7}
+
+/* ─── 響應式 ───────────────────────────────────────────── */
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:28px}
+  .hero-copy{text-align:center}
+  .badges{justify-content:center}
+}
+@media (max-width:520px){
+  .site-header{padding-top:16px}
+  .game-topbar{grid-template-columns:repeat(3,1fr);gap:6px}
+  .stat{padding:8px 4px}
+  .stat strong{font-size:1.05rem}
+  .stat-label{font-size:.62rem}
+  .controls{flex-direction:column}
+  .bet-group{order:2}
+  .spin-btn{width:100%;order:1}
+  .reset-btn{order:3}
+  .paytable ul{gap:6px 14px}
+}
+
+/* ─── 減少動態效果（無障礙）───────────────────────────── */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
