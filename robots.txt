@@ -1,0 +1,13 @@
+# Lucky Reels — robots.txt
+User-agent: *
+Allow: /
+
+# 允許抓取主要靜態資源
+Allow: /index.html
+Allow: /styles.css
+Allow: /game.js
+Allow: /favicon.svg
+Allow: /og-image.svg
+Allow: /manifest.json
+
+Sitemap: https://vip-4.github.io/lucky-reels/sitemap.xml
